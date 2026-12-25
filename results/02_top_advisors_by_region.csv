@@ -1,0 +1,13 @@
+region,region_rank,advisor_name,bookings,premium
+East,1,Advisor 49,32,758400
+East,2,Advisor 54,37,719500
+East,3,Advisor 48,27,509200
+North,1,Advisor 21,42,920000
+North,2,Advisor 07,38,840300
+North,3,Advisor 22,39,764600
+South,1,Advisor 38,33,796700
+South,2,Advisor 34,39,785500
+South,3,Advisor 25,34,708700
+West,1,Advisor 66,34,761800
+West,2,Advisor 65,32,714200
+West,3,Advisor 72,33,691000
